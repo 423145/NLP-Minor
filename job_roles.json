@@ -1,0 +1,35 @@
+{
+  "software engineer": [
+    "python",
+    "java",
+    "sql",
+    "git",
+    "docker"
+  ],
+
+  "machine learning engineer": [
+    "python",
+    "machine learning",
+    "tensorflow",
+    "nlp",
+    "pytorch"
+  ],
+
+  "frontend developer": [
+    "html",
+    "css",
+    "javascript",
+    "react"
+  ],
+
+  "backend developer": [
+    "nodejs",
+    "expressjs",
+    "mongodb",
+    "sql"
+  ]
+
+  
+  
+}
+

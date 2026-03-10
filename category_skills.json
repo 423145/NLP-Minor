@@ -1,0 +1,62 @@
+{
+ "software":["python","java","c","cplusplus","sql","git"],
+
+ "web":["html","css","javascript","nodejs","react"],
+
+ "frontend":["html","css","javascript","react","typescript"],
+
+ "backend":["nodejs","expressjs","mongodb","sql","docker"],
+
+ "fullstack":["html","css","javascript","nodejs","react","mongodb","sql"],
+
+ "mobile":["java","kotlin","swift"],
+
+ "data_science":["python","pandas","numpy","scikit-learn","sql"],
+
+ "data_engineering":["python","spark","hadoop","kafka","sql"],
+
+ "ml":["python","machine learning","tensorflow","pytorch","numpy","pandas"],
+
+ "devops":["docker","kubernetes","aws","linux","git"],
+
+ "cloud":["aws","gcp","azure","docker","kubernetes"],
+
+ "database":["postgresql","mysql","mongodb","sql"],
+
+ "security":["linux","python"],
+
+ "qa":["python","selenium"],
+
+ "embedded":["c","cplusplus"],
+
+ "systems":["linux","c"],
+
+ "product":["sql","python"],
+
+ "game_dev":["csharp","cplusplus"],
+
+ "blockchain":["solidity","javascript"],
+ 
+  "mern":[
+  "mongodb",
+  "expressjs",
+  "react",
+  "nodejs",
+  "javascript"
+ ],
+
+ "mean":[
+  "mongodb",
+  "expressjs",
+  "angular",
+  "nodejs",
+  "javascript"
+ ],
+
+ "lamp":[
+  "linux",
+  "apache",
+  "mysql",
+  "php"
+ ]
+}

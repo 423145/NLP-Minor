@@ -1,0 +1,56 @@
+{
+ "skills":[
+
+  "c",
+  "cplusplus",
+  "csharp",
+  "java",
+  "python",
+
+  "html",
+  "css",
+  "javascript",
+
+  "nodejs",
+  "expressjs",
+  "react",
+
+  "mongodb",
+  "postgresql",
+  "mysql",
+  "sql",
+
+  "git",
+  "docker",
+  "aws",
+
+  "machine learning",
+  "deep learning",
+  "natural language processing",
+  "nlp",
+
+  "tensorflow",
+  "pytorch",
+
+  "pandas",
+  "numpy",
+  "scikit-learn",
+
+  "linux",
+
+  "dotnet",
+
+ "django",
+ "flask",
+ "fastapi",
+ "angular",
+ "vue",
+ "typescript",
+ "selenium",
+ "kotlin",
+ "swift",
+ "apache",
+ "php"
+
+ ]
+}

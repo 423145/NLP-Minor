@@ -1,0 +1,87 @@
+{
+ "software engineer":"software",
+ "software developer":"software",
+ "programmer":"software",
+
+ "web developer":"web",
+ "frontend developer":"frontend",
+ "front end developer":"frontend",
+ "backend developer":"backend",
+ "back end developer":"backend",
+ "full stack developer":"fullstack",
+
+ "mobile developer":"mobile",
+ "android developer":"mobile",
+ "ios developer":"mobile",
+
+ "data scientist":"data_science",
+ "data analyst":"data_science",
+ "data engineer":"data_engineering",
+
+ "machine learning engineer":"ml",
+ "ml engineer": "ml",
+ "ai engineer":"ml",
+ "deep learning engineer":"ml",
+ "nlp engineer":"ml",
+
+ "devops engineer":"devops",
+ "site reliability engineer":"devops",
+ "platform engineer":"devops",
+
+ "cloud engineer":"cloud",
+ "cloud architect":"cloud",
+ "cloud developer":"cloud",
+
+ "database engineer":"database",
+ "database administrator":"database",
+ "db engineer":"database",
+
+ "cybersecurity engineer":"security",
+ "security engineer":"security",
+ "security analyst":"security",
+
+ "qa engineer":"qa",
+ "test engineer":"qa",
+ "automation engineer":"qa",
+
+ "embedded engineer":"embedded",
+ "systems engineer":"systems",
+
+ "data architect":"data_engineering",
+ "big data engineer":"data_engineering",
+
+ "product manager":"product",
+ "technical product manager":"product",
+
+ "game developer":"game_dev",
+
+ "blockchain developer":"blockchain",
+
+ "ai researcher":"ml",
+ "ml researcher":"ml",
+
+ "research scientist":"ml",
+
+ "mern stack developer": "mern",
+ "mern developer": "mern",
+
+ "mean stack developer": "mean",
+ "mean developer": "mean",
+
+ "lamp stack developer": "lamp",
+
+ "django developer": "backend",
+ "flask developer": "backend",
+ "fastapi developer": "backend",
+
+ "react developer": "frontend",
+ "angular developer": "frontend",
+ "vue developer": "frontend",
+
+ "node developer": "backend",
+ "nodejs developer": "backend",
+
+ "python developer": "software",
+ "java developer": "software"
+
+}
