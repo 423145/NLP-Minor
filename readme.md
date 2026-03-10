@@ -36,4 +36,7 @@ pip install -r requirements.txt
 
 Run the Streamlit app:
 
-streamlit run streamlit_app.py
+streamlit run streamlit_app.py (for ranking of two or more resumes)
+
+
+streamlit run streamlit_resume.py (for detailed checiking for a single resume with job description)
